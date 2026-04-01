@@ -1,0 +1,6 @@
+ {
+      "name": "gameforge/reserved",
+      "description": "Reserved vendor namespace for Gameforge",
+      "type": "metapackage",
+      "license": "proprietary"
+  }
